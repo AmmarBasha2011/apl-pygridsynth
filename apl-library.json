@@ -3,7 +3,7 @@
  "package": "pygridsynth",
  "version": "1.0.0",
  "title": "مكتبة pygridsynth للغة APL",
- "description": "مكتبة pygridsynth للغة APL. كلمات عربية للغة APL تلف حزمة pygridsynth.",
+ "description": "تقريب دورانات الكم على بوّابات Clifford+T بأسماء عربية: البحث والتقريب.",
  "entry": "pygridsynth_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
